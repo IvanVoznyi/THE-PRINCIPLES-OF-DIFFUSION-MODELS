@@ -13,9 +13,12 @@ one into a picture, a step-by-step derivation, tested PyTorch, and finally image
 
 | | |
 |---|---|
-| **1,007 slides** | Chapters 1–11 and Appendices A–D, in the book's order |
+| **1,230 slides** | Chapters 1–11 and Appendices A–D, in the book's order |
 | **72 formula groups** | every numbered formula, from the ELBO to MeanFlow |
 | **206 visual slides** | each formula drawn term by term, with a labelled brace under every term |
+| **206 "By hand" slides** | Every formula with small numbers, next to PyTorch that prints the same result |
+| **17 "Try it" slides** | Every chapter: sliders that move the formula and its charts |
+| **Search and glossary** | press `/` to find a slide, a symbol or a word |
 | **131 chain slides** | the derivations, one line at a time, with the move that gets you there |
 | **195 PyTorch slides** | the formula as code; colours link each term to its lines |
 | **70 full-program · 72 run slides** | complete scripts and their real output: numbers that check the math, plots |
@@ -36,6 +39,8 @@ step (Eqs. 2.21–2.24) as an example:
 |---|---|
 | **Why it matters** | The problem diffusion models had before this formula, what it fixes, and an everyday analogy |
 | **Visual** | The formula with a labelled brace under each term, side panels and the key intuition |
+| **By hand** | Small numbers put into the formula, line by line, with a question to try yourself |
+| **Try it** | Sliders that move the formula, calculated live in the browser |
 | **In pictures** | What the formula does to real images: noising, sampling, reconstructions |
 | **Chain** | The book's derivation, every line shown, each step explained |
 | **PyTorch** | The same formula as runnable code, colour-matched term by term to the math |
